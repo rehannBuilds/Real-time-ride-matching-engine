@@ -6,7 +6,7 @@ The project models a city as a weighted graph, computes shortest travel paths us
 
 ---
 
-## 🎯 Objective
+## Objective
 
 The goal of this project is to demonstrate how Data Structures and Algorithms can be applied to solve real-world dispatch and routing problems.
 
